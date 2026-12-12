@@ -1,3 +1,26 @@
+## opencv_apps (humble) - 3.1.2-1
+
+The packages in the `opencv_apps` repository were released into the `humble` distro by running `/usr/bin/bloom-release --rosdistro humble --track humble opencv_apps --override-release-repository-url https://github.com/ros-perception/opencv_apps-release.git --no-pull-request` on `Sat, 12 Dec 2026 12:22:09 -0000`
+
+The `opencv_apps` package was released.
+
+Version of package(s) in repository `opencv_apps`:
+
+- upstream repository: https://github.com/ros-perception/opencv_apps.git
+- release repository: unknown
+- rosdistro version: `null`
+- old version: `3.1.1-1`
+- new version: `3.1.2-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## opencv_apps (humble) - 3.1.1-1
 
 The packages in the `opencv_apps` repository were released into the `humble` distro by running `/usr/bin/bloom-release --rosdistro humble --track humble --new-track --override-release-repository-url https://github.com/ros-perception/opencv_apps-release.git opencv_apps` on `Mon, 30 Nov 2026 22:05:24 -0000`
